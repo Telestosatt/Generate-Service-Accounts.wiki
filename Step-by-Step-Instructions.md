@@ -88,9 +88,3 @@ cd ..
 python3 add_to_team_drive.py -d SharedTeamDriveID
 ```
 > SharedTeamDriveID is the ID of shared drive
-
-***
-# Getting this error 
-
-'python3' is not recognized as an internal or external command, operable program or batch file.
-Use `python` or `py` instead of `python3`
