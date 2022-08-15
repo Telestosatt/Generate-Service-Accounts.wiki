@@ -15,7 +15,11 @@ git clone https://github.com/Telestosatt/Generate-Service-Accounts GSA && cd GSA
 ```
 pip3 install google-api-python-client google-auth-httplib2 google-auth-oauthlib
 ```
-
+# Getting the token file by authorizing your google account
+* Run the below command
+```
+python3 gen_token.py
+``` 
 
 # Getting the Service Account files
 
