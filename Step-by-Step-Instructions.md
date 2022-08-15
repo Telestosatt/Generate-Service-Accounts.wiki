@@ -55,11 +55,17 @@ python3 gen_sa.py --download-keys PROJECTID
 python3 gen_sa_accounts.py --quick-setup 1 --new-only
 ```
 # How to add SAs into Shared Drive
+2 way possible
+* Extract SA emails from json files, make a group of all such emails and add group in shared drive(s) (recommended) 
+* Directly add to shared drive 
+(not recommended because you need to do this every time you want to add SAs to a shared drive, if SAs are not already added ofc)
+
+## Google group method
 * Go into the accounts folder
 ```
 cd accounts
 ```
-> Grab email addresses form all SAs and put them in the emails.txt file
+> we are going to Grab email addresses form all SA json files and put them into a emails.txt file
 
 * For Windows using PowerShell
 ```
@@ -73,7 +79,18 @@ grep -oPh '"client_email": "\K[^"]+' *.json > emails.txt
 ```
 cd ..
 ```
-**Now add emails from emails.txt to a Google Group, then add that Google Group to your Shared Drive and promote to Manager. After that delete email.txt file from the accounts folder.**
+**Now add emails from emails.txt to a Google Group, then add that Google Group to your Shared Drive with necessary permissions.**
+
+**After that delete email.txt file from the accounts folder.**
+
+## Directly add to shared drive
+```
+python3 add_to_team_drive.py -d SharedTeamDriveID
+```
+> SharedTeamDriveID is the ID of shared drive
+
 ***
-# Getting this error - 'python3' is not recognized as an internal or external command, operable program or batch file.
+# Getting this error 
+
+'python3' is not recognized as an internal or external command, operable program or batch file.
 Use `python` or `py` instead of `python3`
