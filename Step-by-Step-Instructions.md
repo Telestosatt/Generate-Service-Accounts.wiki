@@ -74,7 +74,7 @@ grep -oPh '"client_email": "\K[^"]+' *.json > emails.txt
 ```
 cd ..
 ```
-### Now add emails from emails.txt to a Google Group, then add that Google Group to your Shared Drive and promote to Manager. After that delete email.txt file from the accounts folder.
+**Now add emails from emails.txt to a Google Group, then add that Google Group to your Shared Drive and promote to Manager. After that delete email.txt file from the accounts folder.**
 ***
 ### Getting this error - 'python3' is not recognized as an internal or external command, operable program or batch file.
 Use `python` or `py` instead of `python3`
