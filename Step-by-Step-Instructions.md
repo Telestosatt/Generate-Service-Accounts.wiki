@@ -55,7 +55,7 @@ python3 gen_sa.py --download-keys PROJECTID
 python3 gen_sa_accounts.py --quick-setup 1 --new-only
 ```
 # How to add SAs into Shared Drive
-2 way possible
+2 ways possible
 * Extract SA emails from json files, make a group of all such emails and add group in shared drive(s) (recommended) 
 * Directly add to shared drive 
 (not recommended because you need to do this every time you want to add SAs to a shared drive, if SAs are not already added ofc)
